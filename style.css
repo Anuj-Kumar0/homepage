@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#container {
+  height: 100vh;
+}
+
+#header {
+  background-color: #4894ab;
+  min-height: 50vh;
+  transform: skewY(-8deg);
+  transform-origin: top left;
+}
+#projects {
+  background-color: white;
+  min-height: 40vh;
+  transform: skewY(-9deg);
+  transform-origin: top left;
+}
+#contact {
+  background-color: #4894ab;
+  min-height: 30vh;
+}
